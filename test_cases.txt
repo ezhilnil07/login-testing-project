@@ -1,0 +1,4 @@
+1. Empty fields → Error message
+2. Wrong login → Invalid credentials
+3. Correct login → Success
+4. Invalid email → Bug
