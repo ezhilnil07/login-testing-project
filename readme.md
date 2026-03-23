@@ -1,32 +1,23 @@
-# Login & Registration Testing Project
+# Login Testing Project
 
 ## 📌 Project Description
-This is a simple web application developed using HTML, CSS, and JavaScript. It includes Login and Registration functionality. The main purpose of this project is to demonstrate manual testing skills.
-
-## 🚀 Features
-- User Login Form
-- User Registration Form
-- Input Validation
-- Error Messages Display
-
-## 🧪 Testing Performed
-- Tested empty input fields
-- Tested invalid credentials
-- Tested correct login functionality
-- Tested edge cases (spaces, invalid email format)
-
-## 🐞 Bugs Identified
-1. Email format validation missing
-2. Password rules not enforced
-3. Space handling issue in input fields
-4. No backend data storage
+This is a simple login form testing project. It includes manual testing concepts like test cases and bug reports.
 
 ## 🛠️ Technologies Used
 - HTML
 - CSS
-- JavaScript
+- Manual Testing
 
-## 🎯 Learning Outcome
-- Understood manual testing concepts
-- Learned how to write test cases
-- Learned bug identification and reporting
+## ✅ Test Cases
+- Valid login
+- Invalid login
+- Empty fields
+- Invalid email format
+
+## 🐞 Bugs Identified
+- No email validation
+- Weak password allowed
+- No proper error messages
+
+## 🎯 Purpose
+To demonstrate basic manual testing skills for interview preparation.
